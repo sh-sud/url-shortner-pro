@@ -13,7 +13,7 @@ public class UrlShortnerService {
     private final HashMap<String, String> urlMap = new HashMap<>();
 
     public String shortenUrl(String url){
-        String alias = UUID.randomUUID().toString().substring(10);
+        String alias = UUID.randomUUID().toString().substring(0,10);
         urlMap.put(alias,url);
         return alias;
     }
